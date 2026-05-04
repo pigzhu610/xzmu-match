@@ -1,5 +1,5 @@
 const base = process.env.APP_BASE_URL;
-const secret = process.env.MATCH_CRON_SECRET;
+const secret = process.env.MATCH_CRON_SECRET!;
 
 if (!base || !secret) {
   throw new Error("请设置 APP_BASE_URL 和 MATCH_CRON_SECRET");
